@@ -41,6 +41,8 @@ Open http://localhost:8080. Clean up with `./teardown.sh`.
 ## What I tested
 
 - **From-scratch rebuild:** deleted the cluster and recreated everything with `./setup.sh`
+- **Self-healing:** deleted a pod and Kubernetes created a replacement within seconds while the game stayed up
+- **Scaling:** scaled the Deployment from 5 to 10 replicas and back with `kubectl scale`; the new pods reached Running in about a second
 
 ## Troubleshooting notes
 
@@ -53,6 +55,8 @@ Open http://localhost:8080. Clean up with `./teardown.sh`.
 
 ![Game](screenshots/game.png)
 ![Pods](screenshots/pods.png)
+![Self-healing](screenshots/self-healing.png)
+![Scaling](screenshots/scaling.png)
 
 ## Next steps
 
